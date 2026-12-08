@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Form UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>CONTACT FORM<br>UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="form-section basic-section">
+      <h2>BASIC CONTACT FORM</h2>
+      <form class="basic-card" id="basic-form">
+        <h3>Contact Us</h3>
+        <div class="basic-grid">
+          <label>Name<input name="name" placeholder="Your name" required></label>
+          <label>Email<input name="email" type="email" placeholder="Your email" required></label>
+          <label class="full">Subject<input name="subject" placeholder="Subject" required></label>
+          <label class="full">Message<textarea name="message" placeholder="Your message" required maxlength="500"></textarea></label>
+        </div>
+        <button class="basic-submit" type="submit">Send Message</button>
+        <p class="basic-status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="form-section premium-section">
+      <h2>PREMIUM CONTACT FORM</h2>
+      <div class="contact-card">
+        <div class="card-heading">
+          <div class="chat-mark"><i class="fa-regular fa-message"></i></div>
+          <div><h3>Let's Talk 👋</h3><p>We'd love to hear from you!</p><p>Send us a message and we'll respond as soon as possible.</p></div>
+        </div>
+
+        <form id="premium-form" class="premium-form">
+          <div class="fields-row">
+            <div class="field floating-input">
+              <span class="field-icon"><i class="fa-regular fa-user"></i></span>
+              <input id="your-name" name="name" placeholder=" " required>
+              <label for="your-name">Your Name</label>
+            </div>
+            <div class="field floating-input">
+              <span class="field-icon"><i class="fa-regular fa-envelope"></i></span>
+              <input id="your-email" name="email" type="email" placeholder=" " required>
+              <label for="your-email">Your Email</label>
+            </div>
+          </div>
+
+          <div class="field floating-input">
+            <span class="field-icon"><i class="fa-solid fa-tag"></i></span>
+            <input id="your-subject" name="subject" placeholder=" " required>
+            <label for="your-subject">Subject</label>
+          </div>
+
+          <div class="field message-field floating-input">
+            <span class="field-icon"><i class="fa-regular fa-message"></i></span>
+            <textarea id="your-message" name="message" placeholder=" " maxlength="500" required></textarea>
+            <label for="your-message">Message</label>
+            <span class="counter" id="counter">0 / 500</span>
+          </div>
+
+          <button class="premium-submit" id="premium-submit" type="submit">
+            <span class="submit-copy"><strong>Send Message</strong><small>We'll get back to you soon!</small></span>
+            <span class="submit-orb"><i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+          <div class="premium-status" id="premium-status" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="privacy"><i class="fa-regular fa-shield-halved"></i><span><strong>Your privacy is important to us.</strong><small>We'll never share your information.</small></span></div>
+      </div>
+    </section>
+
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

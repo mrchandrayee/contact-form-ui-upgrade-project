@@ -1,0 +1,55 @@
+:root{--blue:#2876ed;--purple:#7139e9;--ink:#252535;--muted:#8c8997}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f4f8;color:var(--ink);font-family:Inter,Arial,sans-serif;padding:34px 18px 42px}
+.page{width:min(100%,440px);margin:auto}
+.hero{text-align:center;margin-bottom:27px}
+.hero h1{font-size:clamp(27px,7vw,36px);line-height:1.08;letter-spacing:-.7px;color:var(--blue);font-weight:900;margin:0}
+.hero p{font-size:13px;font-weight:900;margin:6px 0 0;color:#171721}
+.form-section h2{text-align:center;font-size:18px;line-height:1.2;font-weight:900;margin:0 0 12px;color:#20202c}
+.basic-section{margin-bottom:44px}
+.basic-card{background:#fff;border:1px solid #e9e9ef;border-radius:12px;padding:13px 14px 12px;box-shadow:0 6px 18px #17172a0b}
+.basic-card h3{text-align:center;font-size:12px;margin:0 0 12px}
+.basic-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.basic-grid label{font-size:9px;color:#777482;display:grid;gap:4px}
+.basic-grid .full{grid-column:1/-1}
+.basic-grid input,.basic-grid textarea{width:100%;height:30px;border:1px solid #e6e5eb;border-radius:5px;padding:7px 9px;font:10px Inter;outline:none;background:#fff}
+.basic-grid textarea{height:55px;resize:vertical}
+.basic-grid input:focus,.basic-grid textarea:focus{border-color:#4b91f5;box-shadow:0 0 0 2px #2876ed16}
+.basic-submit{width:100%;height:27px;margin-top:10px;border:0;border-radius:3px;background:#2876ed;color:white;font:600 9px Inter;cursor:pointer}
+.basic-status{font-size:10px;text-align:center;color:#168b59;margin:6px 0 0;min-height:0}
+.premium-section h2{margin-bottom:12px}
+.contact-card{background:#fff;border:1px solid #e9e4ff;border-radius:25px;padding:18px 17px 16px;box-shadow:0 15px 40px #5b2fe90d}
+.card-heading{display:flex;align-items:center;gap:13px;margin-bottom:16px}
+.chat-mark{flex:0 0 53px;width:53px;height:53px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#7b43f2,#5927d9);color:#fff;font-size:20px;box-shadow:0 8px 17px #6935e536}
+.card-heading h3{font-size:18px;margin:0 0 4px;font-weight:800;color:#292638}
+.card-heading p{font-size:9px;line-height:1.45;color:#777382;margin:1px 0}
+.premium-form{display:grid;gap:10px}
+.fields-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.field{position:relative;min-width:0}
+.field input,.field textarea{width:100%;height:39px;border:1px solid #e4dff0;border-radius:10px;background:#fff;padding:0 12px 0 37px;outline:none;font:11px Inter;color:#312d3e;transition:.2s}
+.field textarea{height:80px;padding-top:15px;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:#8a63f0;box-shadow:0 0 0 3px #7139e911}
+.field-icon{position:absolute;z-index:1;left:10px;top:50%;transform:translateY(-50%);width:18px;height:18px;border-radius:6px;background:#f3efff;color:#855be9;display:grid;place-items:center;font-size:9px;pointer-events:none}
+.message-field .field-icon{top:16px;transform:none}
+.floating-input label{position:absolute;left:37px;top:50%;transform:translateY(-50%);font-size:10px;color:#888493;pointer-events:none;transition:.16s}
+.floating-input textarea+label{top:15px;transform:none}
+.floating-input input:focus+label,.floating-input input:not(:placeholder-shown)+label{top:-6px;left:11px;padding:0 4px;background:#fff;color:#7444e3;font-size:8px}
+.floating-input textarea:focus+label,.floating-input textarea:not(:placeholder-shown)+label{top:-6px;left:11px;padding:0 4px;background:#fff;color:#7444e3;font-size:8px}
+.counter{position:absolute;right:11px;bottom:9px;color:#9995a1;font-size:8px}
+.premium-submit{height:41px;border:0;border-radius:10px;background:linear-gradient(100deg,#6631df,#873de8);box-shadow:0 10px 22px #6d37e92e;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 7px 0 13px;cursor:pointer;transition:transform .2s,filter .2s}
+.premium-submit:hover{transform:translateY(-1px);filter:brightness(1.04)}
+.premium-submit:disabled{opacity:.8;cursor:wait}
+.submit-copy{display:grid;text-align:left;gap:2px}
+.submit-copy strong{font-size:10px;font-weight:700}
+.submit-copy small{font-size:8px;opacity:.8}
+.submit-orb{width:28px;height:28px;border-radius:50%;background:#ffffff28;border:1px solid #ffffff4a;display:grid;place-items:center;font-size:10px}
+.privacy{display:flex;align-items:center;gap:9px;margin-top:12px;padding:9px 10px;border-radius:8px;background:#faf8ff;color:#8060ce}
+.privacy>i{font-size:14px}
+.privacy span{display:grid;gap:2px}
+.privacy strong{font-size:8px;color:#4f4b5b}
+.privacy small{font-size:7px;color:#918b9e}
+.premium-status{font-size:10px;text-align:center;color:#168b59;min-height:0}
+.premium-status.success{padding:8px;border-radius:8px;background:#e9f9f0;color:#168b59}
+.premium-status.error{padding:8px;border-radius:8px;background:#fff0f0;color:#c43d48}
+footer{text-align:center;color:var(--blue);font-size:clamp(18px,4.6vw,24px);line-height:1.15;font-weight:900;margin:30px 0 0}
+@media(max-width:390px){body{padding:26px 13px}.contact-card{padding:15px 12px}.fields-row{gap:6px}.field input{padding-left:32px}.field-icon{left:8px}.floating-input label{left:32px}.card-heading h3{font-size:16px}}
